@@ -96,3 +96,14 @@ it-helpdesk/
 
 Shikha
 MCA Graduate
+
+## Project Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### User Dashboard
+![User Dashboard](screenshots/user-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
