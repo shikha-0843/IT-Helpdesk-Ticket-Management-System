@@ -92,18 +92,22 @@ it-helpdesk/
 5. Log in through the Admin Portal.
 6. Manage tickets and update their status.
 
-## Developed By
-
-Shikha
-MCA Graduate
-
 ## Project Screenshots
 
-### Homepage
-![Homepage](screenshots/homepage.png)
+The following screenshots show the main interfaces of the IT Helpdesk Ticket Management System.
 
-### User Dashboard
-![User Dashboard](screenshots/user-dashboard.png)
+### 1. Homepage
+![Homepage](homepage.png)
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+### 2. User Dashboard
+![User Dashboard](user-dashboard.png)
+
+### 3. Admin Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+---
+
+## Developed By
+
+**Shikha**  
+MCA Graduate
